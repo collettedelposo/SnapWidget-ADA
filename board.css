@@ -1,5 +1,5 @@
 .media-grid .media-list-item .media-image-wrapper .post-time {
-    color: #6F767B;
+    color: #6F767B !important;
     font-size: 12px;
     font-weight: 400;
 }
